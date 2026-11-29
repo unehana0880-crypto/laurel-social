@@ -38,3 +38,4 @@
 {"id": "a12", "date": "2026-11-23", "kind": "answer", "image": "2026-11-19b_a12_what-it-costs.png", "run_at": "2026-11-23T06:01:41.842198+00:00", "ig_media_id": "18122993008755509", "fb_post_id": "122205769718833598", "status": "published"}
 {"id": "r11", "date": "2026-11-25", "kind": "ritual", "image": "laurel_05_floor-bedding_1.png", "run_at": "2026-11-25T07:16:03.471761+00:00", "ig_media_id": "17957515533287707", "fb_post_id": "122206029788833598", "status": "published"}
 {"id": "o12", "date": "2026-11-27", "kind": "offer", "image": "laurel_10_entrance_1.png", "run_at": "2026-11-27T06:59:38.070540+00:00", "ig_media_id": "18405978085204922", "fb_post_id": "122206300004833598", "status": "published"}
+{"id": "g01", "date": "2026-11-29", "kind": "answer", "image": "laurel-1129-group-big.png", "run_at": "2026-11-29T06:07:56.552067+00:00", "ig_media_id": "18100048958469383", "fb_post_id": "122206568810833598", "status": "published"}
