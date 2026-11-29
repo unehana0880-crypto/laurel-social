@@ -751,6 +751,34 @@
       ]
     },
     {
+      "id": "g01",
+      "query": "Can a group book at the same time?",
+      "card_title": "Fourteen at once",
+      "capsule": "Yes. Fourteen people can have a facial in the same time slot, and four can have body care. Everyone is assessed individually — the care is matched to each person's skin on the day, so a group of fourteen is fourteen different treatments, not one applied fourteen times.",
+      "facts": [
+        "Up to 14 guests in one facial time slot",
+        "Up to 4 guests at a time for Décolleté & Body Care",
+        "Each guest is assessed separately — there is no fixed menu",
+        "Consultation and treatment in English, start to finish"
+      ],
+      "tags": [
+        "group",
+        "booking",
+        "seoul"
+      ],
+      "kind": "answer",
+      "date": "2026-11-29",
+      "slot": "sun",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel-1129-group-big.png",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
       "id": "a13",
       "query": "Does my skincare need to change in autumn in Korea?",
       "card_title": "What autumn does",
