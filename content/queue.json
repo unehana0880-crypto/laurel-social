@@ -796,7 +796,7 @@
       "date": "2026-11-30",
       "slot": "mon",
       "template": "answer",
-      "status": "pending",
+      "status": "published",
       "ai_image": false,
       "image": "laurel_season_ginkgo.jpg",
       "targets": [
