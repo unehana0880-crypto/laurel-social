@@ -832,7 +832,7 @@
       "date": "2026-12-04",
       "slot": "fri",
       "template": "offer",
-      "status": "pending",
+      "status": "published",
       "ai_image": false,
       "image": "laurel_season_firstsnow.jpg",
       "targets": [
