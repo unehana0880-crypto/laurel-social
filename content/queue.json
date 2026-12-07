@@ -858,7 +858,7 @@
       "date": "2026-12-07",
       "slot": "mon",
       "template": "answer",
-      "status": "pending",
+      "status": "published",
       "ai_image": false,
       "image": "laurel_season_camellia.jpg",
       "targets": [
