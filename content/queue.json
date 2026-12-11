@@ -894,7 +894,7 @@
       "date": "2026-12-11",
       "slot": "fri",
       "template": "offer",
-      "status": "pending",
+      "status": "published",
       "ai_image": false,
       "image": "laurel_season_moonflower.jpg",
       "targets": [
