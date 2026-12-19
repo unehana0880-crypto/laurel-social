@@ -819,7 +819,8 @@
       "targets": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "o13",
@@ -927,7 +928,8 @@
       "targets": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "r14",
@@ -944,7 +946,8 @@
       "targets": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "o15",
@@ -963,7 +966,8 @@
       "targets": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "a16",
@@ -1007,7 +1011,8 @@
       "targets": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "photo": true
     },
     {
       "id": "o16",

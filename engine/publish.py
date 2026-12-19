@@ -5,8 +5,11 @@ references a publicly reachable image URL, then you POST that container's id to
 media_publish. Meta's servers fetch the image themselves, which is why the PNG
 has to live somewhere public first (see host.py — GitHub Pages by default).
 
-Facebook is simpler: the Page photos edge accepts the bytes directly, and unlike
-Instagram it accepts custom alt text, so accessibility text is set there.
+Facebook is simpler: the Page photos edge accepts the bytes directly.
+
+Both networks accept custom alt text. Instagram added an alt_text field on the
+/<ig-user-id>/media container for image posts in March 2025 (images only — not
+reels or stories), so accessibility text is set on both sides now.
 
 Secrets come from the environment, never from a file:
     IG_USER_ID          Instagram *business* account id (numeric)
@@ -64,11 +67,14 @@ def ig_quota_remaining() -> int:
     return max(0, cap - d.get("quota_usage", 0))
 
 
-def ig_publish(image_url: str, caption: str) -> str:
+def ig_publish(image_url: str, caption: str, alt_text: str | None = None) -> str:
     ig, tok = _env("IG_USER_ID"), _env("META_ACCESS_TOKEN")
 
-    container = _post(f"{ig}/media",
-                      {"image_url": image_url, "caption": caption, "access_token": tok})
+    params = {"image_url": image_url, "caption": caption, "access_token": tok}
+    if alt_text:
+        # Image feed posts only; Meta rejects alt_text on reels/stories.
+        params["alt_text"] = alt_text
+    container = _post(f"{ig}/media", params)
     cid = container["id"]
 
     # Meta downloads the image asynchronously; publishing early returns an error.
