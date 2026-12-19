@@ -141,7 +141,7 @@ def main() -> int:
                  "image": fname, "run_at": datetime.now(timezone.utc).isoformat()}
         try:
             if "instagram" in post["targets"]:
-                entry["ig_media_id"] = publish.ig_publish(url, built["caption"])
+                entry["ig_media_id"] = publish.ig_publish(url, built["caption"], built["alt_text"])
             if "facebook" in post["targets"]:
                 entry["fb_post_id"] = publish.fb_publish(local, built["caption"], built["alt_text"])
             post["status"] = "published"

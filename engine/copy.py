@@ -117,6 +117,12 @@ def build(post: dict) -> dict:
         body = post["line"]
         cta = f"{post['cta']} — same-day often available."
 
+    if post.get("photo"):
+        # Real photograph, not a lettering card: describe the scene, never say
+        # "card reading ...". Set "photo": true on any post whose image is a photo.
+        alt = (f"Photograph at {biz['entity']['name']} — {post.get('card_title', '').rstrip('.')}. "
+               f"Personalized K-beauty skincare studio in {hood}, English-speaking consultation.")
+
     parts = [head, "", body, "", *[f"{DIVIDER} {f}" for f in facts]]
     if disclaimer:
         # Expectation-setting outranks polish. This never gets trimmed for length.
