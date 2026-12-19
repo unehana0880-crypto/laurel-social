@@ -901,6 +901,132 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "a15",
+      "query": "Is a custom facial actually customized?",
+      "card_title": "We apply, then we watch",
+      "capsule": "At ours, yes — and you can watch it being decided. A layer goes on, then we read how your skin takes it: how fast it absorbs, where it sits on top instead, where it reddens. That reading chooses the next layer, and sometimes it chooses that there should not be one.",
+      "facts": [
+        "Each layer is read before the next is chosen",
+        "How fast it absorbs shows where the barrier is thin",
+        "Sometimes the right next step is no next step"
+      ],
+      "tags": [
+        "method",
+        "consultation",
+        "custom-facial"
+      ],
+      "kind": "answer",
+      "date": "2026-12-21",
+      "slot": "mon",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel_1221_texture-cheek.jpg",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "r14",
+      "card_title": "Done by hand, on the ondol floor",
+      "line": "Your therapist works in hanbok, on the floor, with her hands. The ondol floor is simply where the room is most comfortable to lie on. And hands tell you what a device cannot — where the skin is tight, where it is holding tension, where to slow down.",
+      "sub": "The treatment room",
+      "kind": "ritual",
+      "date": "2026-12-23",
+      "slot": "wed",
+      "template": "ritual",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel_1223_therapist-hanbok.jpg",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "o15",
+      "service": "premium",
+      "angle": "The ampoule is chosen, not assigned",
+      "line": "The ampoules on the shelf are not a menu. Which one opens depends on what your skin assessment showed that day — and the written Skin Report you take home says why it was that one, and what to use at home after.",
+      "cta": "Book on the hour, 10:00–19:00",
+      "card_title": "Premium Custom Care + Skin Report",
+      "kind": "offer",
+      "date": "2026-12-25",
+      "slot": "fri",
+      "template": "offer",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel_1225_ampoules-still.jpg",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "a16",
+      "query": "Why do Korean skincare treatments happen on the floor?",
+      "card_title": "Ondol — the floor you lie on",
+      "capsule": "Because the traditional ondol floor carries heat from underneath rather than through the air. Lying on it under a quilt brings you up to temperature evenly and slowly, unlike a table that works on one side of you. It also puts your therapist beside you rather than standing over you.",
+      "facts": [
+        "The traditional ondol floor carries heat from below, not the air",
+        "Even on every side, and slow",
+        "Treatment happens on the floor, by hand"
+      ],
+      "tags": [
+        "korean-tradition",
+        "ondol",
+        "the-room"
+      ],
+      "kind": "answer",
+      "date": "2026-12-28",
+      "slot": "mon",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel_1228_ondol-card.jpg",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "r15",
+      "card_title": "The last week of the year",
+      "line": "Quiet week in Hongdae. The people who come in now are mostly ending a long trip, or ending a long year. We do not turn either into a conversation unless you want one. Hands, the ondol floor, and an hour where nothing is asked of you.",
+      "sub": "The treatment room",
+      "kind": "ritual",
+      "date": "2026-12-30",
+      "slot": "wed",
+      "template": "ritual",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel_1230_hands-hanbok.jpg",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
+    },
+    {
+      "id": "o16",
+      "service": "signature",
+      "angle": "As seen on Arirang TV",
+      "line": "Arirang TV came to the studio to film what a real K-beauty appointment looks like — not a product haul, but an actual skin assessment and the care that follows from it. That is still what every booking is: your skin read first, then the treatment decided.",
+      "cta": "Book on the hour, 10:00–19:00",
+      "card_title": "Featured on Arirang TV",
+      "kind": "offer",
+      "date": "2027-01-01",
+      "slot": "fri",
+      "template": "offer",
+      "status": "pending",
+      "ai_image": false,
+      "image": "laurel_0101_arirang-card.jpg",
+      "targets": [
+        "instagram",
+        "facebook"
+      ]
     }
   ]
 }
