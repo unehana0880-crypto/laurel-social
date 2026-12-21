@@ -921,7 +921,7 @@
       "date": "2026-12-21",
       "slot": "mon",
       "template": "answer",
-      "status": "pending",
+      "status": "published",
       "ai_image": false,
       "image": "laurel_1221_texture-cheek.jpg",
       "targets": [
