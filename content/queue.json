@@ -1032,6 +1032,270 @@
         "facebook"
       ],
       "alt": "A dark card reading 'Featured on Arirang TV', noting that the broadcaster visited the studio to film a K-beauty appointment. Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "a17",
+      "date": "2027-01-04",
+      "slot": "mon",
+      "kind": "answer",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0104_consultations.jpg",
+      "query": "How does an esthetician know what your skin needs?",
+      "card_title": "10,000+ consultations",
+      "capsule": "By comparison, mostly. We hold more than 10,000 recorded consultations from guests of over 50 nationalities, so your skin is read against people of similar ethnicity, age and type — not against Korean skin alone. Accuracy comes from how many you have seen.",
+      "facts": [
+        "10,000+ recorded consultations since opening",
+        "Guests from more than 50 nationalities",
+        "Compared by ethnicity, age and skin type"
+      ],
+      "tags": [
+        "method",
+        "consultation",
+        "kbeauty"
+      ],
+      "alt": "A dark card with '10,000+' in large gold type, reading 'recorded consultations, 50+ nationalities' and 'Accuracy comes from how many you have seen.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "r16",
+      "date": "2027-01-06",
+      "slot": "wed",
+      "kind": "ritual",
+      "template": "ritual",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0106_byhand.jpg",
+      "card_title": "By hand",
+      "line": "Your therapist works on the ondol floor, in hanbok, with her hands. Hands tell you what a device cannot — where the skin is tight, where it is holding tension, where to slow down.",
+      "sub": "The treatment room",
+      "alt": "A dark card reading 'By hand', 'on the ondol floor, in hanbok', and 'Hands tell you what a device cannot.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "o17",
+      "date": "2027-01-08",
+      "slot": "fri",
+      "kind": "offer",
+      "template": "offer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0108_90min.jpg",
+      "service": "body",
+      "angle": "Ninety minutes, in order",
+      "line": "Décolleté, shoulders and face are cared for by hand, by your therapist, while the bed works along your back and legs. A sheet mask of your choice, and the full Signature facial included.",
+      "cta": "Book on the hour, 10:00–19:00",
+      "card_title": "Décolleté & Body Care",
+      "alt": "A dark card reading '90 min', 'body and face, in one ritual', and 'Décolleté, shoulders and face by hand. Back and legs by the bed.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "a18",
+      "date": "2027-01-11",
+      "slot": "mon",
+      "kind": "answer",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0111_nodevice.jpg",
+      "query": "Do skin analysis machines actually tell you anything?",
+      "card_title": "No device",
+      "capsule": "They measure one moment accurately, and that is the trouble. A reading taken today shifts with how long ago you washed, how you slept, and how far you flew. We read tone, texture and response by eye and by hand instead, because a number cannot tell you which ingredient to use.",
+      "facts": [
+        "Device readings shift with sleep, travel and washing",
+        "We read tone, texture and response",
+        "The reading chooses the ingredient, not a score"
+      ],
+      "tags": [
+        "method",
+        "skin-analysis",
+        "myth"
+      ],
+      "alt": "A dark card reading 'No device', 'we read tone, texture and response', and 'A number cannot tell you which ingredient to use.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "r17",
+      "date": "2027-01-13",
+      "slot": "wed",
+      "kind": "ritual",
+      "template": "ritual",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0113_3min.jpg",
+      "card_title": "Three minutes from Exit 1",
+      "line": "Hongik University Station, Exit 1, three minutes on foot. There is an Ediya Coffee on the ground floor and a glass door at the entrance. Search LAUREL STUDIO on Google Maps or Kakao Map.",
+      "sub": "Finding us",
+      "alt": "A dark card reading '3 minutes', 'from Hongik Univ. Station, Exit 1', and 'There is an Ediya Coffee on the ground floor.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "o18",
+      "date": "2027-01-15",
+      "slot": "fri",
+      "kind": "offer",
+      "template": "offer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0115_report.jpg",
+      "service": "premium",
+      "angle": "Written down, not spoken",
+      "line": "Korean clients come back for a check-up, so their routine is written for one month. You cannot easily come back, so yours is written for two to three — a routine and a shopping list, in your language, sent by email after your visit.",
+      "cta": "Book on the hour, 10:00–19:00",
+      "card_title": "Premium Custom Care + Skin Report",
+      "alt": "A dark card reading '2–3 months', 'your routine, written in your language', and 'Korean clients come back. You cannot, so we write it down.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "a19",
+      "date": "2027-01-18",
+      "slot": "mon",
+      "kind": "answer",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0118_onebyone.jpg",
+      "query": "What is the therapist watching during a facial?",
+      "card_title": "One at a time",
+      "capsule": "Ingredients go on in stages, not all at once. After each one we watch what your skin does with it — which ones settle it, which ones flush it, which ones it ignores. That is the reading, and it is what goes into the report you take home.",
+      "facts": [
+        "Ingredients are layered one at a time",
+        "Each reaction is noted as it happens",
+        "The record becomes your skin report"
+      ],
+      "tags": [
+        "method",
+        "texture",
+        "consultation"
+      ],
+      "alt": "A dark card reading 'One at a time', 'ingredients go on in stages', and 'Which ones settle your skin, which ones flush it.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "r18",
+      "date": "2027-01-20",
+      "slot": "wed",
+      "kind": "ritual",
+      "template": "ritual",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0120_age7.jpg",
+      "card_title": "From age 7",
+      "line": "Children are welcome with a parent from age seven, at the same price as adults, because we use gentler products and take more time. Families stay in one room — parents and children side by side, so nobody is left on their own.",
+      "sub": "Families",
+      "alt": "A dark card reading 'From age 7', 'children welcome with a parent', and 'Families stay in one room, side by side.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "o19",
+      "date": "2027-01-22",
+      "slot": "fri",
+      "kind": "offer",
+      "template": "offer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0122_14guests.jpg",
+      "service": "all",
+      "angle": "Coming together",
+      "line": "One room for two, one for five, one for seven. Up to fourteen guests can have a facial at the same time — together, not one after another. Five or more, message us first and we will hold the room before it is taken.",
+      "cta": "Book on the hour, 10:00–19:00",
+      "card_title": "Groups and families",
+      "alt": "A dark card reading 'Up to 14', 'guests at the same time', and 'Together, not one after another.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "a20",
+      "date": "2027-01-25",
+      "slot": "mon",
+      "kind": "answer",
+      "template": "answer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0125_languages.jpg",
+      "query": "Can I get a facial in Seoul if I do not speak Korean?",
+      "card_title": "9 languages",
+      "capsule": "Yes. English, Japanese and Chinese are spoken by our staff. For every other language your checklist and guide cards sit on a tablet — choose your country and the whole thing appears in your language, nine of them, Arabic and Hebrew included. Your written report is sent in your language too.",
+      "facts": [
+        "English, Japanese and Chinese spoken in the room",
+        "Nine languages on the guide tablet",
+        "Your written report arrives in your language"
+      ],
+      "tags": [
+        "language",
+        "booking",
+        "seoul"
+      ],
+      "alt": "A dark card reading '9 languages', 'your checklist and guide cards on a tablet', and 'Choose your country and it all appears in your language.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "r19",
+      "date": "2027-01-27",
+      "slot": "wed",
+      "kind": "ritual",
+      "template": "ritual",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0127_tellus.jpg",
+      "card_title": "Tell us first",
+      "line": "Pregnancy, a pacemaker, a metal implant, recent surgery — tell us before you book. The thermal bed is not suitable during pregnancy, and we will guide you to a face-only programme instead, with everything else unchanged.",
+      "sub": "Before you book",
+      "alt": "A dark card reading 'Tell us first', listing pregnancy, pacemaker, metal implant and recent surgery, and 'We will guide you to a face-only programme instead.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
+    },
+    {
+      "id": "o20",
+      "date": "2027-01-29",
+      "slot": "fri",
+      "kind": "offer",
+      "template": "offer",
+      "status": "pending",
+      "ai_image": false,
+      "targets": [
+        "instagram",
+        "facebook"
+      ],
+      "image": "laurel_0129_nodeposit.jpg",
+      "service": "signature",
+      "angle": "Pay after your care",
+      "line": "No deposit and no prepayment. You pay after your care — card, Apple Pay or cash. The assessment comes first, and what is used on your skin is decided once we have looked at it.",
+      "cta": "Book on the hour, 10:00–19:00",
+      "card_title": "Signature Custom Facial",
+      "alt": "A dark card reading 'No deposit', 'you pay after your care', and 'Card, Apple Pay or cash.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
     }
   ]
 }
