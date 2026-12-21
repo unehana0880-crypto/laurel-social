@@ -532,7 +532,7 @@
       "service": "premium",
       "angle": "Take it home",
       "line": "The hour ends. The report does not.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00",
       "card_title": "Premium Custom Care + Skin Report",
       "kind": "offer",
       "date": "2026-11-06",
@@ -952,7 +952,7 @@
       "service": "premium",
       "angle": "The ampoule is chosen, not assigned",
       "line": "The ampoules on the shelf are not a menu. Which one opens depends on what your skin assessment showed that day — and the written Skin Report you take home says why it was that one, and what to use at home after.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00",
       "card_title": "Premium Custom Care + Skin Report",
       "kind": "offer",
       "date": "2026-12-25",
@@ -1018,7 +1018,7 @@
       "service": "signature",
       "angle": "As seen on Arirang TV",
       "line": "Arirang TV came to the studio to film what a real K-beauty appointment looks like — not a product haul, but an actual skin assessment and the care that follows from it. That is still what every booking is: your skin read first, then the treatment decided.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00",
       "card_title": "Featured on Arirang TV",
       "kind": "offer",
       "date": "2027-01-01",
@@ -1095,7 +1095,7 @@
       "service": "body",
       "angle": "Ninety minutes, in order",
       "line": "Décolleté, shoulders and face are cared for by hand, by your therapist, while the bed works along your back and legs. A sheet mask of your choice, and the full Signature facial included.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00 · last Body & Skin at 18:30",
       "card_title": "Décolleté & Body Care",
       "alt": "A dark card reading '90 min', 'body and face, in one ritual', and 'Décolleté, shoulders and face by hand. Back and legs by the bed.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
     },
@@ -1161,7 +1161,7 @@
       "service": "premium",
       "angle": "Written down, not spoken",
       "line": "Korean clients come back for a check-up, so their routine is written for one month. You cannot easily come back, so yours is written for two to three — a routine and a shopping list, in your language, sent by email after your visit.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00",
       "card_title": "Premium Custom Care + Skin Report",
       "alt": "A dark card reading '2–3 months', 'your routine, written in your language', and 'Korean clients come back. You cannot, so we write it down.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
     },
@@ -1227,7 +1227,7 @@
       "service": "all",
       "angle": "Coming together",
       "line": "One room for two, one for five, one for seven. Up to fourteen guests can have a facial at the same time — together, not one after another. Five or more, message us first and we will hold the room before it is taken.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00",
       "card_title": "Groups and families",
       "alt": "A dark card reading 'Up to 14', 'guests at the same time', and 'Together, not one after another.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
     },
@@ -1293,7 +1293,7 @@
       "service": "signature",
       "angle": "Pay after your care",
       "line": "No deposit and no prepayment. You pay after your care — card, Apple Pay or cash. The assessment comes first, and what is used on your skin is decided once we have looked at it.",
-      "cta": "Book on the hour, 10:00–19:00",
+      "cta": "Book on the hour, 10:00–20:00",
       "card_title": "Signature Custom Facial",
       "alt": "A dark card reading 'No deposit', 'you pay after your care', and 'Card, Apple Pay or cash.' Laurel Studio, K-beauty skincare studio in Hongdae, Seoul."
     }
