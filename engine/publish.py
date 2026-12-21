@@ -64,11 +64,27 @@ def ig_quota_remaining() -> int:
     return max(0, cap - d.get("quota_usage", 0))
 
 
-def ig_publish(image_url: str, caption: str) -> str:
+def ig_publish(image_url: str, caption: str, alt_text: str | None = None) -> str:
+    """Instagram accepts alt text on the container since the March 2025 API change.
+
+    It is sent when we have it, but it is never allowed to cost us the post: if
+    the container is rejected while alt_text is present, the same container is
+    retried once without it. A post that goes out without alt text is a small
+    loss; a post that does not go out at all is the failure mode this whole
+    repository exists to avoid.
+    """
     ig, tok = _env("IG_USER_ID"), _env("META_ACCESS_TOKEN")
 
-    container = _post(f"{ig}/media",
-                      {"image_url": image_url, "caption": caption, "access_token": tok})
+    params = {"image_url": image_url, "caption": caption, "access_token": tok}
+    if alt_text:
+        params["alt_text"] = alt_text
+    try:
+        container = _post(f"{ig}/media", params)
+    except MetaError:
+        if not alt_text:
+            raise
+        params.pop("alt_text")
+        container = _post(f"{ig}/media", params)
     cid = container["id"]
 
     # Meta downloads the image asynchronously; publishing early returns an error.

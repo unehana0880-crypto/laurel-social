@@ -90,7 +90,7 @@ def build(post: dict) -> dict:
         facts = post["facts"]
         cta = (f"Programs from {_price(cheapest)}. Treatments on the hour, 10:00–19:00 — "
                f"same-day often available. Message us on WhatsApp, Telegram or DM.")
-        alt = (f"Typographic card reading '{post['card_title']}' — {biz['entity']['name']}, "
+        alt = (f"'{post['card_title']}' — {biz['entity']['name']}, "
                f"English-speaking K-beauty skincare studio in {hood}, founded by Hana Kim.")
 
     elif kind == "ritual":
@@ -98,7 +98,7 @@ def build(post: dict) -> dict:
         body = post["line"]
         facts = biz["differentiators"][:3]
         cta = "Book on the hour, 10:00–19:00. Message us on WhatsApp, Telegram or DM."
-        alt = (f"Editorial serif card reading '{post['card_title']}' — "
+        alt = (f"'{post['card_title']}' — "
                f"{biz['entity']['name']}, personalized K-beauty skincare studio in {hood}.")
 
     else:  # offer
@@ -107,13 +107,13 @@ def build(post: dict) -> dict:
             head = "Three programs. Fixed prices."
             facts = [f"{s['name']} — {s['duration_min']} min — {_price(s)}" for s in
                      sorted(biz["services"], key=lambda s: s["code"])]
-            alt = f"Price card listing the three K-beauty programs at {biz['entity']['name']} in {hood}."
+            alt = f"The three K-beauty programs at {biz['entity']['name']} in {hood}, with prices."
         else:
             s = config.service(svc)
             head = f"{s['name']} — {s['duration_min']} minutes — {_price(s)}"
             facts = s["includes"][:4]
             disclaimer = s.get("important_disclaimer")
-            alt = f"Card for {s['name']}, {s['duration_min']} minutes, at {biz['entity']['name']} in {hood}."
+            alt = f"{s['name']}, {s['duration_min']} minutes, at {biz['entity']['name']} in {hood}."
         body = post["line"]
         cta = f"{post['cta']} — same-day often available."
 
@@ -130,5 +130,10 @@ def build(post: dict) -> dict:
     warnings = _compliance_check(caption, biz) + _banned_word_check(caption, br)
     if len(caption) > 2200:
         warnings.append(f"caption is {len(caption)} chars — Instagram truncates at 2200")
+
+    # A row may carry its own alt text. A photograph is not a card, and only the
+    # person who chose the photograph knows what is in it, so a hand-written
+    # `alt` on the row always wins over the generated fallback above.
+    alt = post.get("alt") or alt
 
     return {"caption": caption, "alt_text": alt[:990], "warnings": warnings}
