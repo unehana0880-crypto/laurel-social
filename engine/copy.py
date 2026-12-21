@@ -31,6 +31,17 @@ def _entity_block(biz: dict) -> str:
     ])
 
 
+def _hours(biz: dict) -> str:
+    """Opening hours come from config, never from a literal in this file.
+
+    They were hardcoded here once and drifted out of step with config/business.json,
+    so a single post could state one closing time on its card and another in its
+    caption. The config file is the only place the hours are written down now.
+    """
+    ops = biz["operations"]
+    return f"{ops['opens']}\u2013{ops['closes']}"
+
+
 def _price(s: dict) -> str:
     return f"${s['price_usd']} / ₩{s['price_krw']:,}"
 
@@ -88,7 +99,7 @@ def build(post: dict) -> dict:
         head = post["query"]
         body = post["capsule"]
         facts = post["facts"]
-        cta = (f"Programs from {_price(cheapest)}. Treatments on the hour, 10:00–19:00 — "
+        cta = (f"Programs from {_price(cheapest)}. Treatments on the hour, {_hours(biz)} — "
                f"same-day often available. Message us on WhatsApp, Telegram or DM.")
         alt = (f"'{post['card_title']}' — {biz['entity']['name']}, "
                f"English-speaking K-beauty skincare studio in {hood}, founded by Hana Kim.")
@@ -97,7 +108,7 @@ def build(post: dict) -> dict:
         head = post["card_title"]
         body = post["line"]
         facts = biz["differentiators"][:3]
-        cta = "Book on the hour, 10:00–19:00. Message us on WhatsApp, Telegram or DM."
+        cta = f"Book on the hour, {_hours(biz)}. Message us on WhatsApp, Telegram or DM."
         alt = (f"'{post['card_title']}' — "
                f"{biz['entity']['name']}, personalized K-beauty skincare studio in {hood}.")
 
