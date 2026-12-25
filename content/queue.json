@@ -958,7 +958,7 @@
       "date": "2026-12-25",
       "slot": "fri",
       "template": "offer",
-      "status": "pending",
+      "status": "published",
       "ai_image": false,
       "image": "laurel_1225_ampoules-still.jpg",
       "targets": [
